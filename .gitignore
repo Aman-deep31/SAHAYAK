@@ -1,0 +1,31 @@
+# Exclude all batch files
+*.bat
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded files
+uploads/
+data/uploads/
+
+# IDE files
+.vscode/
+.idea/
